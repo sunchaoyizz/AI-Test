@@ -1,0 +1,13 @@
+
+> frontend@0.0.0 dev
+> vite --host 0.0.0.0 --port 3000
+
+
+  VITE v5.4.21  ready in 298 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://172.23.234.186:3000/
+5:22:22 PM [vite] hmr update /src/views/AiView.vue, /src/views/AiView.vue?vue&type=style&index=0&scoped=cdf65e7f&lang.css
+5:23:04 PM [vite] hmr update /src/views/AiView.vue, /src/views/AiView.vue?vue&type=style&index=0&scoped=cdf65e7f&lang.css
+5:25:31 PM [vite] hmr update /src/views/AiView.vue
+5:30:27 PM [vite] hmr update /src/views/AiView.vue

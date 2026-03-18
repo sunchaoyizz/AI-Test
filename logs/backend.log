@@ -1,0 +1,96 @@
+INFO:     Will watch for changes in these directories: ['/home/suncy/AI-Test']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [5558] using WatchFiles
+INFO:     Started server process [5577]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:60020 - "GET /api/ai/video/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60030 - "GET /api/ai/video/92/content HTTP/1.1" 502 Bad Gateway
+WARNING:  WatchFiles detected changes in 'app/database/base.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5577]
+INFO:     Started server process [5752]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/ai/routes.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5752]
+INFO:     Started server process [5843]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/ai/services.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5843]
+INFO:     Started server process [5878]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/ai/services.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5878]
+INFO:     Started server process [6023]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/ai/services.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [6023]
+INFO:     Started server process [6057]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/ai/services.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [6057]
+INFO:     Started server process [6104]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:36928 - "GET /api/ai/image/history HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:36938 - "GET /api/ai/video/history HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:42134 - "POST /api/users/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42140 - "GET /api/ai/video/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42152 - "GET /api/ai/video/92/content HTTP/1.1" 410 Gone
+WARNING:  WatchFiles detected changes in 'app/ai/routes.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [6104]
+WARNING:  WatchFiles detected changes in 'app/ai/schemas.py'. Reloading...
+INFO:     Started server process [6700]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:49272 - "GET /api/ai/image/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49284 - "GET /api/ai/video/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49286 - "GET /api/ai/video/history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49176 - "POST /api/ai/video/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43866 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43870 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43872 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33398 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33400 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33408 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48232 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48242 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48254 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51648 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51656 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51666 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35276 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35278 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35286 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50046 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50056 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39664 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39680 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39688 - "GET /api/ai/requests/95/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39698 - "GET /api/ai/video/95/content HTTP/1.1" 200 OK

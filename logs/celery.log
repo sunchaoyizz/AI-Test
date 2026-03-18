@@ -1,0 +1,56 @@
+ 
+ -------------- celery@DESKTOP-IRT0JM8 v5.3.4 (emerald-rush)
+--- ***** ----- 
+-- ******* ---- Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39 2026-03-18 16:54:27
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         app:0x73c86f718080
+- ** ---------- .> transport:   redis://:**@localhost:6379/0
+- ** ---------- .> results:     redis://:**@localhost:6379/0
+- *** --- * --- .> concurrency: 16 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . app.celery.tasks.process_ai_image_generation
+  . app.celery.tasks.process_ai_text_generation
+  . app.celery.tasks.process_ai_video_generation
+  . app.celery.tasks.process_payment_callback
+  . app.celery.tasks.send_email
+
+[2026-03-18 16:54:28,199: WARNING/MainProcess] /home/suncy/miniconda3/envs/AIProject/lib/python3.12/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-03-18 16:54:28,204: INFO/MainProcess] Connected to redis://:**@localhost:6379/0
+[2026-03-18 16:54:28,204: WARNING/MainProcess] /home/suncy/miniconda3/envs/AIProject/lib/python3.12/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-03-18 16:54:28,205: INFO/MainProcess] mingle: searching for neighbors
+[2026-03-18 16:54:29,216: INFO/MainProcess] mingle: all alone
+[2026-03-18 16:54:29,226: INFO/MainProcess] celery@DESKTOP-IRT0JM8 ready.
+[2026-03-18 17:31:39,057: INFO/MainProcess] Task app.celery.tasks.process_ai_video_generation[14bde577-6476-4632-9c07-e7b17f60de5c] received
+[2026-03-18 17:31:39,293: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncSubmitTask&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:31:39,420: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:31:44,548: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:31:49,792: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:31:54,986: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:31:58,659: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:32:03,837: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:32:08,996: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:32:14,113: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:32:19,378: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:32:24,539: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:32:28,262: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:32:33,386: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:32:38,514: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:32:43,799: INFO/ForkPoolWorker-15] HTTP Request: POST https://visual.volcengineapi.com?Action=CVSync2AsyncGetResult&Version=2022-08-31 "HTTP/1.1 200 OK"
+[2026-03-18 17:32:43,818: INFO/ForkPoolWorker-15] Task app.celery.tasks.process_ai_video_generation[14bde577-6476-4632-9c07-e7b17f60de5c] succeeded in 67.66713322400028s: {'video_url': 'https://v3-aiop.aigc-cloud.com/b16da96a7b0741b86dcf2eb6d570633e/69ba7f50/video/tos/cn/tos-cn-v-242bcc/c092ba4d9c0d45adbbe3db8d6d77c434/?a=764792&ch=0&cr=0&dr=0&er=0&lr=default&cd=0%7C0%7C0%7C0&br=9299&bt=9299&cs=0&ft=GbtG6uO3pyygZmo0PG~G0RkVQ9w6x&mime_type=video_mp4&qs=13&rc=amY3bWlrbzw6OTgzNGczM0BpamY3bWlrbzw6OTgzNGczM0AzZzQ0cWdmL3FhLS1kXjBzYSMzZzQ0cWdmL3FhLS1kXjBzcw%3D%3D&btag=c0000e00008000&dy_q=1773826363&l=20260318173242E653F556F8400405DD70', 'task_id': '16995729136197599036', 'status': 'done'}
